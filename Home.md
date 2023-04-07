@@ -1,0 +1,9 @@
+O sistema de controle de leite da Cooperativa CooperLeite tem como objetivo gerenciar todas as etapas da produção de leite, desde a coleta até a comercialização, de forma integrada e eficiente. Para isso, o sistema conta com três tipos de usuários: cliente, funcionário e administrador, cada um com permissões e funções específicas.
+
+O cliente tem acesso ao sistema para visualizar a quantidade de leite entregue todos os dias. Além disso, há um botão para emitir relatórios das entregas realizadas. Já o funcionário é responsável por cadastrar o leite entregue de cada cliente, informando o total de leite entregue pela associação (L), o total de leite entregue para empresa terceira (l), o total depositado pela empresa terceira (R$), o valor do leite bruto recebido (R$), o valor do leite líquido recebido (R$), as despesas do período (R$) e a forma de pagamento ao produtor.
+
+O administrador tem acesso a todas as permissões do sistema, além de poder cadastrar usuários, funcionários, clientes, empresas terceiras e leites. Também é possível gerar relatórios diários, mensais e anuais, com informações sobre os totais de leite entregue, leite entregue para empresa terceira, depósito realizado pela empresa terceira, valor do leite bruto recebido, valor do leite líquido recebido, despesas do período e forma de pagamento ao produtor. Adicionalmente, há um relatório por cliente disponível para consulta.
+
+Para manter o sistema atualizado e alinhado com as flutuações do mercado, o administrador também tem acesso ao cadastro do valor do litro do leite mensalmente, possibilitando um maior controle financeiro e melhor tomada de decisões.
+
+Em resumo, o sistema de controle de leite da Cooperativa CooperLeite é uma ferramenta fundamental para gerenciar todas as etapas da produção de leite, integrando informações de diferentes setores e garantindo uma gestão mais eficiente e produtiva.
